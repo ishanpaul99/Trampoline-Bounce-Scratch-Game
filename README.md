@@ -4,13 +4,20 @@ Trampoline Bounce is a simple, fun and fast-paced arcade-style game developed en
 
 As time progresses, the gameplay becomes increasingly intense, requiring quick reflexes, careful timing, and constant movement to stay alive. A single collision with any incoming ball immediately ends the game, making survival both challenging and exciting.
 
-## 🎮 Play the Game
+## Play the Game
 https://scratch.mit.edu/projects/1320475796/
 
-## 🕹 Controls
+## Controls
 - Spacebar → Jump upward
 - Bounce on the trampoline to earn points
 - Avoid the incoming balls to survive
 
-## 📦 Project File
+## Project File
 This repository contains the complete [Scratch Project File](./TrampolineBounce.sb3) for the game.
+
+## Planned Improvements
+- Add dynamic difficulty scaling
+- Introduce collectible power-ups
+- Improve character animations
+- Add custom sound effects and music
+- Include different obstacle types
